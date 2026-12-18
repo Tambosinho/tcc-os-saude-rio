@@ -1,0 +1,10 @@
+*.csv
+*.csv.gz
+*.parquet
+*.pkl
+*.dbc
+*.dbf
+*.zip
+*.pdf
+*.xlsx
+__pycache__/
